@@ -1,0 +1,9 @@
+{
+  "package_type": "agent_template",
+  "version": "1.0.0",
+  "description": "基于 AutoVulMine 证据分级方法论的白盒安全审计专家模板，内置 Source-to-Sink 审计规范与 Python AST 高危 Sink 预检脚本。",
+  "name": "whitebox-security-auditor",
+  "persona": {
+    "dir": "persona"
+  }
+}

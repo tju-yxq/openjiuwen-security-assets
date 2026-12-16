@@ -1,0 +1,14 @@
+name: chrome-cdp-mcp
+version: 1.0.0
+display_name: Chrome 浏览器 CDP 调试与安全连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动不依赖 Node/Playwright/Puppeteer 等外部软件或第三方 pip 包）。面向 openJiuwen 生态移植实现的 Chrome DevTools Protocol (CDP) stdio MCP 连接器，内置 RFC 6455 WebSocket 客户端，支持标签页管理、页面导航、DOM 快照、点击输入、截图与页面安全诊断。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - Chrome
+  - CDP
+  - 浏览器调试
+  - MCP连接器
+  - openJiuwen

@@ -1,0 +1,14 @@
+name: overleaf-latex-mcp
+version: 1.0.0
+display_name: Overleaf 与 LaTeX 论文协作连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与运行不依赖 TeX Live/Git/Node 等外部软件或第三方 pip 包）。面向 openJiuwen 的 Overleaf Git 同步目录与 LaTeX 论文协作 stdio MCP 连接器，支持项目/文件浏览、章节树解析、按章节读写与引用完整性诊断。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - Overleaf
+  - LaTeX
+  - 论文写作
+  - MCP连接器
+  - openJiuwen

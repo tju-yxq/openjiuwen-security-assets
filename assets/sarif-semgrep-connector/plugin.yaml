@@ -1,0 +1,14 @@
+name: sarif-semgrep-connector
+version: 1.0.1
+display_name: SARIF 与 Semgrep 扫描导入连接器
+description: 版本 v1.0.1｜运行依赖：python3 指令（Python >= 3.10，纯 Python 标准库，启动与运行不依赖 Semgrep/CodeQL 等外部软件或第三方 pip 包）。基于 AutoVulMine 扫描导入链路封装的 stdio MCP 连接器，支持直接解析并归一化 SARIF 2.1.0 与 Semgrep JSON 报告，按严重度过滤汇总输出结构化安全线索。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - SARIF
+  - Semgrep
+  - 安全扫描
+  - MCP连接器
+  - AutoVulMine

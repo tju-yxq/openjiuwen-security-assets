@@ -1,0 +1,12 @@
+{
+  "package_type": "agent_group",
+  "version": "1.0.0",
+  "description": "三角色漏洞审计与修复推演专家团（白盒审计专家 -> 修复推演工程师 -> 证据复核验收官），内置确定性三阶段交接契约校验器。",
+  "name": "autovulmine-audit-fix-team",
+  "instruction": "严格按三阶段闭环协同：（1）whitebox-security-auditor 追踪 Source->Sink、完成 CWE/CVSS 3.1 定级并提供基线失败 PoC；（2）patch-rehearsal-engineer 在隔离工作区应用最小 unified diff 并完成红绿双回归与 SHA-256 哈希绑定；（3）evidence-review-verifier 通过 scripts/team_handoff_runner.py 校验交接报文，仅对零回归、改动受控的修复签发 APPROVED_FOR_DELIVERY。",
+  "agents": [
+    "whitebox-security-auditor",
+    "patch-rehearsal-engineer",
+    "evidence-review-verifier"
+  ]
+}

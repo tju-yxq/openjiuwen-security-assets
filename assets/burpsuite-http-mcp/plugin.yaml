@@ -1,0 +1,14 @@
+name: burpsuite-http-mcp
+version: 1.0.0
+display_name: Burp Suite 与 HTTP 报文审计连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与运行不依赖 Burp Suite/Java/Node 等外部软件或第三方 pip 包）。面向 openJiuwen 的授权 Web 安全审计 stdio MCP 连接器，支持离线解析 Burp XML 导出历史、HTTP 安全头/Cookie/CORS 审计、JWT 检查、编解码与响应 Diff，并可选通过本机回环端口桥接运行中的 Burp Suite MCP 服务。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - BurpSuite
+  - HTTP审计
+  - Web安全
+  - MCP连接器
+  - AutoVulMine

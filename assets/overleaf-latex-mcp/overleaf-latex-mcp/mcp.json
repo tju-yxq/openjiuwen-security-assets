@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "overleaf-latex-mcp": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "scripts/overleaf_mcp.py"
+      ],
+      "timeout": 30000
+    }
+  }
+}

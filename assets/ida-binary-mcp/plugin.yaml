@@ -1,0 +1,15 @@
+name: ida-binary-mcp
+version: 1.0.0
+display_name: IDA Pro 桥接与二进制逆向分析连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与离线分析不依赖 IDA Pro/Ghidra/radare2 等外部软件或第三方 pip 包）。面向 openJiuwen 的二进制逆向与安全审计 stdio MCP 连接器，支持纯离线解析 PE/ELF 文件头、节区香农熵、编译安全缓解（ASLR/DEP/NX/PIE）与字符串提取，并可选通过本机回环端口桥接运行中的 IDA Pro MCP 服务。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - IDA
+  - 二进制逆向
+  - ELF
+  - PE
+  - MCP连接器
+  - AutoVulMine

@@ -1,0 +1,14 @@
+name: whitebox-security-auditor
+version: 1.0.0
+display_name: 白盒安全审计专家
+description: 基于 AutoVulMine 证据分级方法论的白盒代码安全审计专家模板：支持 Source-to-Sink 数据流追踪、CWE/CVSS 3.1 规范定级，并内置零依赖 Python AST 高危 Sink 预检与证据契约校验脚本。
+runtime:
+  type: agent-template
+metadata:
+  author: tju-yxq
+  tags:
+  - 安全审计
+  - 白盒审计
+  - 代码审查
+  - CWE
+  - AutoVulMine

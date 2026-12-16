@@ -1,0 +1,14 @@
+name: autovulmine-audit-fix-team
+version: 1.0.0
+display_name: 漏洞审计与修复推演专家团
+description: 三角色闭环安全专家团（白盒审计专家 -> 修复推演工程师 -> 证据复核验收官）：打通源码漏洞挖掘、隔离双回归补丁验证与审批门控交付全流程，内置三阶段交接契约校验器。
+runtime:
+  type: agent-group
+metadata:
+  author: tju-yxq
+  tags:
+  - 安全审计
+  - 漏洞修复
+  - 专家团
+  - 修复推演
+  - AutoVulMine

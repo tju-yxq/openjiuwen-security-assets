@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "chrome-cdp-mcp": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "scripts/chrome_cdp_mcp.py"
+      ],
+      "env": {
+        "CHROME_CDP_URL": "http://127.0.0.1:9222"
+      },
+      "timeout": 30000
+    }
+  }
+}
