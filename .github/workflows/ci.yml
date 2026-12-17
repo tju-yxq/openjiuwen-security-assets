@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - name: Run all 9 zero-dependency asset self-tests
+      - name: Run all 14 zero-dependency asset self-tests
         run: |
           set -e
           python3 assets/sarif-semgrep-connector/sarif-semgrep-connector/scripts/mcp_server.py --self-test
@@ -29,6 +29,11 @@ jobs:
           python3 assets/cve-osv-mcp/cve-osv-mcp/scripts/cve_osv_mcp.py --self-test
           python3 assets/burpsuite-http-mcp/burpsuite-http-mcp/scripts/burpsuite_mcp.py --self-test
           python3 assets/ida-binary-mcp/ida-binary-mcp/scripts/ida_binary_mcp.py --self-test
+          python3 assets/tdsql-mcp/tdsql-mcp/scripts/tdsql_mcp.py --self-test
+          python3 assets/arxiv-scholar-mcp/arxiv-scholar-mcp/scripts/arxiv_scholar_mcp.py --self-test
+          python3 assets/tls-dns-inspector-mcp/tls-dns-inspector-mcp/scripts/tls_dns_inspector_mcp.py --self-test
+          python3 assets/webhook-notify-mcp/webhook-notify-mcp/scripts/webhook_notify_mcp.py --self-test
+          python3 assets/docker-inspect-mcp/docker-inspect-mcp/scripts/docker_inspect_mcp.py --self-test
           python3 assets/vuln-repair-rehearsal-swarm/scripts/rehearsal_gate.py --self-test
           python3 assets/whitebox-security-auditor/whitebox-security-auditor/scripts/sink_prescan.py --self-test
           python3 assets/autovulmine-audit-fix-team/autovulmine-audit-fix-team/scripts/team_handoff_runner.py --demo

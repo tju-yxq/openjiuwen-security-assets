@@ -1,0 +1,14 @@
+name: webhook-notify-mcp
+version: 1.0.0
+display_name: 飞书企微钉钉统一告警推送连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与运行不依赖任何外部软件或第三方 pip 包）。支持飞书交互卡片、企业微信 Markdown、钉钉机器人 HMAC-SHA256 加签推送与 dry_run 离线预览，内置官方域名白名单防止 SSRF。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - 飞书
+  - 企业微信
+  - 钉钉
+  - Webhook告警
+  - MCP连接器

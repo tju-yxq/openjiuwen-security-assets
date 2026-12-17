@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "docker-inspect-mcp": {
+      "command": "python3",
+      "args": [
+        "scripts/docker_inspect_mcp.py"
+      ]
+    }
+  }
+}

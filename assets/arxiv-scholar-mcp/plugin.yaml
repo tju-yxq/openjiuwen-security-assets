@@ -1,0 +1,14 @@
+name: arxiv-scholar-mcp
+version: 1.0.0
+display_name: arXiv 与 Crossref 学术论文检索连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与运行不依赖任何外部软件或第三方 pip 包）。直连公开免密 arXiv Atom 与 Crossref DOI 接口，支持论文检索、摘要与 PDF 获取、引用次数查询以及标准 BibTeX 生成与离线语法校验，可与 overleaf-latex-mcp 无缝配合。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - arXiv
+  - Crossref
+  - BibTeX
+  - 学术科研
+  - MCP连接器

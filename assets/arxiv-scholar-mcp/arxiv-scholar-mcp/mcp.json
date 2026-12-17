@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "arxiv-scholar-mcp": {
+      "command": "python3",
+      "args": [
+        "scripts/arxiv_scholar_mcp.py"
+      ]
+    }
+  }
+}

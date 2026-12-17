@@ -1,0 +1,14 @@
+name: docker-inspect-mcp
+version: 1.0.0
+display_name: Docker 容器巡检与配置安全审计连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与离线审计不依赖任何外部软件、docker CLI 或第三方 pip 包）。通过本机 Docker Engine API（仅限本机 Unix Socket 或 127.0.0.1）实现容器列表、配置检查（敏感环境变量自动脱敏）与日志抓取，并内置离线 Dockerfile 与 docker-compose.yml 安全审计。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - Docker
+  - 容器安全
+  - Dockerfile审计
+  - 运维排障
+  - MCP连接器

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tls-dns-inspector-mcp": {
+      "command": "python3",
+      "args": [
+        "scripts/tls_dns_inspector_mcp.py"
+      ]
+    }
+  }
+}

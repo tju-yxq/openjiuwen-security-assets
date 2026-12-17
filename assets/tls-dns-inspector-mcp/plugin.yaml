@@ -1,0 +1,14 @@
+name: tls-dns-inspector-mcp
+version: 1.0.0
+display_name: TLS 证书与 DNS 站点安全诊断连接器
+description: 版本 v1.0.0｜运行依赖：python3 指令（Python >= 3.10，100% 纯 Python 标准库实现，启动与运行不依赖任何外部软件或第三方 pip 包）。实时检测公网站点 TLS 证书链/过期天数/SAN/加密套件、DNS A/AAAA/PTR 解析与 HTTPS 安全响应头，内置 SSRF 防护与离线 PEM 私钥泄露检测。
+runtime:
+  type: agent-mcp
+metadata:
+  author: tju-yxq
+  tags:
+  - TLS
+  - DNS
+  - SSL证书
+  - 站点诊断
+  - MCP连接器

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "webhook-notify-mcp": {
+      "command": "python3",
+      "args": [
+        "scripts/webhook_notify_mcp.py"
+      ]
+    }
+  }
+}
