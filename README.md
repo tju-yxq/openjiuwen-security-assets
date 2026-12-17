@@ -18,10 +18,10 @@
 | 5 | Burp Suite 与 HTTP 报文审计连接器 | `burpsuite-http-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/65bb2ddf9a9f44c5888e21a68fac0c0f?version=1.0.0) | 原始 HTTP 请求/响应安全审计、JWT 解码、Burp XML 解析与本机桥接（6 工具） |
 | 6 | IDA Pro 桥接与二进制逆向分析连接器 | `ida-binary-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/30f1661d73c942e8b4f6809ae8847a69?version=1.0.0) | 离线 ELF/PE 节表与编译加固（NX/PIE/Canary）分析 + 本机 IDA RPC 桥接（5 工具） |
 | 7 | TDSQL 与 MySQL 受控读写与审计连接器 | `tdsql-mcp` | Connector (`agent-mcp`) | `v1.1.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/7cf6c08765614f77ba12334c59413934?version=1.1.0) | 腾讯云 TDSQL / TDSQL-C 通用受控读写（默认只读 + 参数化写/DDL 开关 + 敏感列脱敏，8 工具） |
-| 8 | arXiv 与 Crossref 学术论文检索连接器 | `arxiv-scholar-mcp` | Connector (`agent-mcp`) | `v1.0.0` | 待上传 | arXiv Atom 与 Crossref DOI 免密论文检索、BibTeX 生成与离线语法校验（5 工具） |
-| 9 | TLS 证书与 DNS 站点安全诊断连接器 | `tls-dns-inspector-mcp` | Connector (`agent-mcp`) | `v1.0.0` | 待上传 | 公网 TLS 证书过期/SAN/套件巡检、DNS 解析、HTTPS 安全头与 PEM 私钥泄露检测（4 工具） |
-| 10 | 飞书企微钉钉统一告警推送连接器 | `webhook-notify-mcp` | Connector (`agent-mcp`) | `v1.0.0` | 待上传 | 飞书卡片/企微/钉钉 Webhook 统一推送、HMAC-SHA256 加签与官方域名白名单防护（4 工具） |
-| 11 | Docker 容器巡检与配置安全审计连接器 | `docker-inspect-mcp` | Connector (`agent-mcp`) | `v1.0.0` | 待上传 | 本机 Docker Engine API 巡检（敏感环境变量脱敏）+ 离线 Dockerfile/Compose 审计（5 工具） |
+| 8 | arXiv 与 Crossref 学术论文检索连接器 | `arxiv-scholar-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/8473151f52864150942a9a70189575c3?version=1.0.0) | arXiv Atom 与 Crossref DOI 免密论文检索、BibTeX 生成与离线语法校验（5 工具） |
+| 9 | TLS 证书与 DNS 站点安全诊断连接器 | `tls-dns-inspector-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/ceca86efce2a4c45abf3df130f7bc22a?version=1.0.0) | 公网 TLS 证书过期/SAN/套件巡检、DNS 解析、HTTPS 安全头与 PEM 私钥泄露检测（4 工具） |
+| 10 | 飞书企微钉钉统一告警推送连接器 | `webhook-notify-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/106ef8512a904d4b99161f0c277d2afa?version=1.0.0) | 飞书卡片/企微/钉钉 Webhook 统一推送、HMAC-SHA256 加签与官方域名白名单防护（4 工具） |
+| 11 | Docker 容器巡检与配置安全审计连接器 | `docker-inspect-mcp` | Connector (`agent-mcp`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/aeb51c67df2d47cbb8e4d9d961d21336?version=1.0.0) | 本机 Docker Engine API 巡检（敏感环境变量脱敏）+ 离线 Dockerfile/Compose 审计（5 工具） |
 | 12 | 漏洞修复推演集群技能 | `vuln-repair-rehearsal-swarm` | SwarmSkill | `v1.0.0` | Agentic Hub 已提交 | 漏洞复现 → 最小补丁 → 回归门禁自动裁决（`rehearsal_gate.py`） |
 | 13 | 白盒安全审计专家 | `whitebox-security-auditor` | Expert (`agent_template`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/7f00825ad16a4142972c6c543a2e9504?version=1.0.0) | 基于 Python AST 的危险 Sink 预扫描与 Finding 契约校验 |
 | 14 | 漏洞审计与修复推演专家团 | `autovulmine-audit-fix-team` | Expert Team (`agent_group`) | `v1.0.0` | [Hub 页面](https://agentichub.openjiuwen.com/assets/9da1597a839d4690a4445db5bb9fa632?version=1.0.0) | 审计专家 + 修复工程师 + 回归评审官三阶段交接校验器 |
